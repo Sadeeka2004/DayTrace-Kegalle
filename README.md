@@ -62,6 +62,56 @@ The system focuses on information discovery and day-visit planning. It does **no
 
 ---
 
+## 📸 Screenshots
+
+The screenshots below show the application running locally with the project's sample attraction data.
+
+### 🌐 Public Website
+
+**Home Page**
+
+<img src="docs/screenshots/01-home.jpg" alt="DayTrace Kegalle home page with search and project highlights" width="100%">
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Explore Places</b> – search, sort and category filters<br><br>
+      <img src="docs/screenshots/02-explore.jpg" alt="Explore Places page with search and category filters" width="100%">
+    </td>
+    <td width="50%" valign="top">
+      <b>Attraction Details</b> – photo gallery, location and travel information<br><br>
+      <img src="docs/screenshots/03-place-details.jpg" alt="Attraction details page with photo gallery and travel information" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Interactive Map</b> – attraction markers and route preview tools<br><br>
+      <img src="docs/screenshots/04-map.jpg" alt="Interactive map with attraction markers and place card" width="100%">
+    </td>
+    <td width="50%" valign="top">
+      <b>My Day Plan</b> – selected places arranged as a visit sequence<br><br>
+      <img src="docs/screenshots/05-day-plan.jpg" alt="One-day visit plan with reorder and remove controls" width="100%">
+    </td>
+  </tr>
+</table>
+
+### 🔐 Administrator Panel
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Admin Dashboard</b> – statistics and attraction records<br><br>
+      <img src="docs/screenshots/06-admin-dashboard.jpg" alt="Administrator dashboard with statistics and attraction records" width="100%">
+    </td>
+    <td width="50%" valign="top">
+      <b>Image Management</b> – primary image selection and gallery control<br><br>
+      <img src="docs/screenshots/07-image-management.jpg" alt="Image management page with primary image selection" width="100%">
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🗺️ Project Area
 
 The application focuses on attractions within approximately **25 km of Wilpola, Aranayake, Kegalle District**.
